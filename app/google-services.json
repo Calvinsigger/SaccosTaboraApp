@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47966048719",
+    "project_id": "saccostabora-8bf1b",
+    "storage_bucket": "saccostabora-8bf1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47966048719:android:0b145b4111c7f94c6082ba",
+        "android_client_info": {
+          "package_name": "com.example.saccostaboraapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBincAMKt1fRex2rNLRX7WP8BJ976GYw_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
