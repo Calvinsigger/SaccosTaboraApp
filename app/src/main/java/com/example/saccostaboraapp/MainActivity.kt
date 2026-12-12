@@ -55,9 +55,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// ==========================================
-// 1. AUTH SCREEN (LOGIN, REGISTER, FORGOT PASSWORD)
-// ==========================================
 @Composable
 fun AuthScreen(onLoginSuccess: (String) -> Unit) {
     val context = LocalContext.current
@@ -176,9 +173,6 @@ fun AuthScreen(onLoginSuccess: (String) -> Unit) {
     }
 }
 
-// ==========================================
-// 2. ACCOUNT SCREEN (BAADA YA LOGIN)
-// ==========================================
 @Composable
 fun AccountScreen(userEmail: String, onDialUssd: () -> Unit, onLogout: () -> Unit) {
     Column(
@@ -191,7 +185,6 @@ fun AccountScreen(userEmail: String, onDialUssd: () -> Unit, onLogout: () -> Uni
         Text("Umeingia kama: $userEmail", fontSize = 16.sp, color = MaterialTheme.colorScheme.primary)
         Spacer(modifier = Modifier.height(48.dp))
 
-        // Tumetumia Emoji badala ya Icon kuepuka makosa ya library
         Text("📞", fontSize = 64.sp)
 
         Spacer(modifier = Modifier.height(16.dp))
@@ -214,9 +207,6 @@ fun AccountScreen(userEmail: String, onDialUssd: () -> Unit, onLogout: () -> Uni
     }
 }
 
-// ==========================================
-// 3. USSD SIMULATOR (HATUA KWA HATUA)
-// ==========================================
 @Composable
 fun UssdScreen(onBack: () -> Unit) {
     val context = LocalContext.current
